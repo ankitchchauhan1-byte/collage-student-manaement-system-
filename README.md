@@ -1,4 +1,4 @@
-College Student Management System
+College Student data Management System
 
 
 -Introduction
